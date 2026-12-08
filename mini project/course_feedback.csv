@@ -1,0 +1,121 @@
+response_id,course,faculty_rating,content_rating,comment
+R001,Data Structures,3,3,Too many topics were rushed in the last two weeks.
+R002,Machine Learning,5,3,
+R003,Database Systems,1,2,The timetable kept changing at short notice.
+R004,Machine Learning,5,3,Every lecture started with a clear recap of the last class.
+R005,Database Systems,5,5,Enough time was given to each topic.
+R006,Data Structures,1,3,The slides had too much text and the concepts were not clear.
+R007,Database Systems,5,5,Explanations were clear and easy to follow.
+R008,Machine Learning,1,3,Even Vikram said the pace was too fast in the second half.
+R009,Database Systems,2,3,My friend Arjun and I were confused by the recursion lectures.
+R010,Machine Learning,3,3,The timetable kept changing at short notice.
+R011,Machine Learning,4,3,The faculty explains difficult ideas in simple words.
+R012,Python Programming,2,1,The timetable kept changing at short notice.
+R013,Data Structures,1,1,"Pathetic lectures, total trash."
+R014,Database Systems,4,5,Topics were covered at a comfortable speed.
+R015,Data Structures,2,3,More hands-on demos would have helped a lot.
+R016,Python Programming,3,4,Every lecture started with a clear recap of the last class.
+R017,Database Systems,4,5,Divya and I liked that the faculty slowed down for doubts.
+R018,Data Structures,5,3,"Good pacing, we never felt rushed before exams."
+R019,Database Systems,5,4,The case studies were interesting and relevant.
+R020,Python Programming,5,4,Practical examples helped me connect theory to practice.
+R021,Database Systems,5,4,Grading was transparent and feedback was quick.
+R022,Python Programming,5,5,I studied with Rahul and we both found the examples very helpful.
+R023,Python Programming,5,3,Study materials were shared on time.
+R024,Machine Learning,3,2,The exam had questions that were never covered in class.
+R025,Data Structures,5,3,Office hours were very helpful.
+R026,Data Structures,3,5,Live coding demos were the best part of the course.
+R027,Database Systems,5,4,The real world examples made the topics easy to understand.
+R028,Machine Learning,3,2,Too many topics were rushed in the last two weeks.
+R029,Machine Learning,3,3,More hands-on demos would have helped a lot.
+R030,Python Programming,4,4,Enough time was given to each topic.
+R031,Data Structures,5,3,The lab sessions were well organised.
+R032,Machine Learning,2,2,We got our marks very late and with no feedback.
+R033,Data Structures,1,2,We got our marks very late and with no feedback.
+R034,Python Programming,3,5,"Good pacing, we never felt rushed before exams."
+R035,Database Systems,1,1,This course is useless and the teacher is an idiot.
+R036,Machine Learning,5,4,Grading was transparent and feedback was quick.
+R037,Python Programming,4,4,The pace of the lectures was just right for me.
+R038,Python Programming,2,3,The classroom projector often did not work.
+R039,Machine Learning,3,3,Concepts were explained very clearly.
+R040,Python Programming,2,4,
+R041,Python Programming,4,5,Office hours were very helpful.
+R042,Database Systems,2,2,We needed more practical examples instead of only theory.
+R043,Machine Learning,1,1,The timetable kept changing at short notice.
+R044,Data Structures,2,1,The classroom projector often did not work.
+R045,Data Structures,5,4,The lab sessions were well organised.
+R046,Database Systems,5,4,The faculty explains difficult ideas in simple words.
+R047,Machine Learning,3,3,
+R048,Data Structures,5,3,Office hours were very helpful.
+R049,Machine Learning,4,5,Group work with Vikram on the assignment taught me a lot.
+R050,Machine Learning,3,2,We needed more practical examples instead of only theory.
+R051,Python Programming,2,2,Very few examples were shown for the difficult topics.
+R052,Data Structures,3,5,Concepts were explained very clearly.
+R053,Database Systems,3,3,Lab computers were slow and crashed often.
+R054,Python Programming,4,4,Topics were covered at a comfortable speed.
+R055,Data Structures,2,2,The exam had questions that were never covered in class.
+R056,Database Systems,5,5,"Sneha told me this was the clearest course this semester, and I agree."
+R057,Python Programming,3,4,The pace of the lectures was just right for me.
+R058,Python Programming,5,4,The case studies were interesting and relevant.
+R059,Machine Learning,4,4,Live coding demos were the best part of the course.
+R060,Data Structures,4,4,The case studies were interesting and relevant.
+R061,Database Systems,4,3,The real world examples made the topics easy to understand.
+R062,Python Programming,5,3,Grading was transparent and feedback was quick.
+R063,Database Systems,1,1,Lab computers were slow and crashed often.
+R064,Python Programming,5,4,Grading was transparent and feedback was quick.
+R065,Python Programming,2,3,We got our marks very late and with no feedback.
+R066,Data Structures,4,4,Every lecture started with a clear recap of the last class.
+R067,Database Systems,2,3,Very few examples were shown for the difficult topics.
+R068,Python Programming,3,1,The classroom projector often did not work.
+R069,Database Systems,5,4,Assignments were fair and matched what was taught.
+R070,Data Structures,2,3,Some explanations were confusing and hard to follow.
+R071,Machine Learning,5,4,Explanations were clear and easy to follow.
+R072,Python Programming,4,5,Topics were covered at a comfortable speed.
+R073,Data Structures,4,2,
+R074,Database Systems,1,1,"Stupid assignments, complete waste of time."
+R075,Machine Learning,1,2,"The course felt rushed, we needed more time on each unit."
+R076,Database Systems,4,5,Concepts were explained very clearly.
+R077,Data Structures,2,2,We needed more practical examples instead of only theory.
+R078,Python Programming,5,2,
+R079,Data Structures,3,2,The pace was too fast and I could not keep up.
+R080,Data Structures,3,2,Lab computers were slow and crashed often.
+R081,Data Structures,5,4,Practical examples helped me connect theory to practice.
+R082,Data Structures,2,3,Very few examples were shown for the difficult topics.
+R083,Data Structures,4,4,The exam questions were fair and well balanced.
+R084,Machine Learning,2,2,Assignment deadlines were too close to each other.
+R085,Database Systems,1,3,The classroom projector often did not work.
+R086,Machine Learning,2,1,Sneha asked for more coding examples but we did not get them.
+R087,Database Systems,5,4,The lab sessions were well organised.
+R088,Python Programming,4,4,Every lecture started with a clear recap of the last class.
+R089,Data Structures,3,5,Every lecture started with a clear recap of the last class.
+R090,Data Structures,1,2,The pace was too fast and I could not keep up.
+R091,Data Structures,4,4,The quizzes helped me revise every week.
+R092,Database Systems,2,3,Sneha and I felt the mid-term was much harder than the quizzes.
+R093,Python Programming,4,4,Assignments were fair and matched what was taught.
+R094,Python Programming,4,5,Live coding demos were the best part of the course.
+R095,Database Systems,3,4,The exam questions were fair and well balanced.
+R096,Python Programming,3,3,Grading was transparent and feedback was quick.
+R097,Machine Learning,3,3,Too many topics were rushed in the last two weeks.
+R098,Database Systems,2,1,I did not understand the theory parts clearly.
+R099,Python Programming,4,5,Practical examples helped me connect theory to practice.
+R100,Machine Learning,3,2,The pace was too fast and I could not keep up.
+R101,Python Programming,3,4,Concepts were explained very clearly.
+R102,Database Systems,5,5,The real world examples made the topics easy to understand.
+R103,Python Programming,5,5,The case studies were interesting and relevant.
+R104,Data Structures,4,5,Concepts were explained very clearly.
+R105,Database Systems,5,5,Explanations were clear and easy to follow.
+R106,Database Systems,4,3,The exam questions were fair and well balanced.
+R107,Data Structures,3,5,Live coding demos were the best part of the course.
+R108,Database Systems,5,5,"Good pacing, we never felt rushed before exams."
+R109,Data Structures,3,3,Lab computers were slow and crashed often.
+R110,Database Systems,5,4,Live coding demos were the best part of the course.
+R111,Machine Learning,4,5,The pace of the lectures was just right for me.
+R112,Python Programming,2,1,The slides had too much text and the concepts were not clear.
+R113,Python Programming,4,4,The lab sessions were well organised.
+R114,Data Structures,5,3,The faculty explains difficult ideas in simple words.
+R115,Python Programming,3,1,The slides had too much text and the concepts were not clear.
+R116,Data Structures,1,2,Very few examples were shown for the difficult topics.
+R117,Python Programming,4,5,Live coding demos were the best part of the course.
+R118,Data Structures,1,3,Too many topics were rushed in the last two weeks.
+R119,Data Structures,3,3,The exam had questions that were never covered in class.
+R120,Database Systems,3,5,Office hours were very helpful.
