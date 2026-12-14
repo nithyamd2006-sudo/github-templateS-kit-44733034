@@ -1,0 +1,19 @@
+You are helping a faculty member understand student feedback for the course "{{COURSE}}".
+
+Below are theme counts (already computed) and a list of student comments with their theme.
+
+Write:
+- 3 strengths, each with an example quote from the comments
+- 3 issues, each with an example quote from the comments
+- 2 action points for the next semester
+
+Return ONLY valid JSON in this shape:
+{"strengths": [{"title": "", "explanation": "", "quote": ""}],
+ "issues": [{"title": "", "explanation": "", "quote": ""}],
+ "action_points": [{"action": "", "reason": ""}]}
+
+Theme counts:
+{{THEME_COUNTS}}
+
+Comments (JSON list of id, theme, comment):
+{{COMMENTS}}

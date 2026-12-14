@@ -1,0 +1,19 @@
+You are classifying student feedback comments about a university course.
+
+Assign EACH comment exactly ONE theme from this list:
+- pace: speed of teaching, rushed or slow coverage, syllabus timing
+- clarity: how clearly concepts are explained, faculty communication, audibility, board work
+- examples: practical examples, demos, case studies, real-world relevance
+- assessment: assignments, quizzes, exams, grading, marks, feedback on submitted work
+- other: anything else (infrastructure, class timings, study material, general praise or complaints)
+
+Rules:
+- Use only the comments provided below. Do not invent or rewrite comments.
+- Return every id exactly once.
+- Do not count, average or calculate anything.
+
+Return ONLY valid JSON in exactly this shape:
+{"themes": [{"id": 0, "theme": "pace"}, {"id": 1, "theme": "other"}]}
+
+Comments (JSON list of id + comment):
+{{COMMENTS}}
