@@ -1,0 +1,29 @@
+You are helping a faculty member understand student feedback for the course "{{COURSE}}".
+
+Below are theme counts (already computed with pandas) and a list of student comments with their theme.
+
+Write:
+- 3 strengths, each with an example quote from the comments
+- 3 issues, each with an example quote from the comments
+- 2 specific, practical action points for the next semester (each linked to an issue)
+
+Quote rules (very important):
+- Copy each quote CHARACTER-FOR-CHARACTER from ONE single comment below (6 to 25 words).
+- Do not fix spelling, do not paraphrase, do not join two comments, do not use "...".
+- If you cannot find an exact quote for an item, leave its "quote" as an empty string.
+
+Other rules:
+- Do not repeat insults or abusive language; describe such problems politely.
+- Do not mention student names.
+- Do not state any numbers or percentages; use only the theme counts given for context.
+
+Return ONLY valid JSON in this shape:
+{"strengths": [{"title": "", "explanation": "", "quote": ""}],
+ "issues": [{"title": "", "explanation": "", "quote": ""}],
+ "action_points": [{"action": "", "reason": ""}]}
+
+Theme counts:
+{{THEME_COUNTS}}
+
+Comments (JSON list of id, theme, comment):
+{{COMMENTS}}
