@@ -13,7 +13,7 @@ import feedback_utils as fu
 
 load_dotenv()
 
-DEFAULT_MODEL = os.getenv("GROQ_model="openai/gpt-oss-120b"")
+DEFAULT_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 SAMPLE_CSV = Path(__file__).parent / "data" / "course_feedback.csv"
 BATCH_SIZE = 40
 PROMPT_VERSIONS = {"v2 (verbatim-quote rules)": "summary", "v1 (baseline)": "summary_v1"}
