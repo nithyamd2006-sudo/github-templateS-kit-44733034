@@ -2,7 +2,7 @@
 
 Usage:  python tests/run_tests.py            # print results
         python tests/run_tests.py --write-log  # also (re)write test-log.md
-These cover every deterministic rule. The live-LLM tests (T17-T21) must be run in the app.
+These cover every deterministic rule. The live-LLM tests (L01-L08) must be run in the app.
 """
 import io
 import re
