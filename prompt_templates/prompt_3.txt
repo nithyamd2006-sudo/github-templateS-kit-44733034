@@ -1,0 +1,11 @@
+PROMPT 3: COURSE FEEDBACK ANALYSIS
+
+BEFORE:
+Analyze the student feedback.
+
+AFTER:
+Act as an education data analyst. Analyse the student feedback and identify the major strengths, common problems, recurring themes, and practical improvement suggestions. Organize the findings using clear headings and support conclusions with evidence from the feedback.
+
+SCORE:
+Before: 4/10
+After: 9/10
