@@ -1,0 +1,23 @@
+PROMPT 1: STOCK MARKET EXPLANATION
+
+TASK:
+Explain how the stock market works for a first-year student.
+
+WEAK PROMPT (BEFORE):
+Explain about stock market.
+
+IMPROVED PROMPT (AFTER):
+ROLE: You are a finance lecturer teaching first-year students.
+
+TASK: Explain how the stock market works.
+
+CONTEXT: Students are beginners and have basic knowledge of percentages.
+
+INSTRUCTIONS:
+Use simple financial terms and explain the important concepts clearly. Keep the explanation within 150 words. Do not give investment advice or recommend stocks.
+
+FORMAT:
+One short paragraph followed by four bullet points.
+
+EVALUATION:
+Record the actual before-and-after scores after testing both prompts.
