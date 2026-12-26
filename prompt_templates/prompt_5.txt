@@ -1,0 +1,11 @@
+PROMPT 5: ACTION POINT GENERATION
+
+BEFORE:
+Give suggestions.
+
+AFTER:
+Act as an academic improvement advisor. Based on the student feedback, generate five practical action points for improving teaching quality and student learning. Make each suggestion specific, realistic, and easy to implement.
+
+SCORE:
+Before: 3/10
+After: 9/10
