@@ -1,0 +1,24 @@
+PROMPT 2: GENERATIVE AI EXPLANATION
+
+
+TASK:
+Explain Generative AI to a beginner.
+
+WEAK PROMPT (BEFORE):
+What is AI?
+
+IMPROVED PROMPT (AFTER):
+ROLE: You are a computer science teacher.
+
+TASK: Explain Generative AI.
+
+CONTEXT: The reader is a beginner with no technical knowledge.
+
+INSTRUCTIONS:
+Explain in simple English. Include the meaning of Generative AI, how it works, three real-world applications, and two limitations.
+
+FORMAT:
+Use a short introduction and clear bullet points.
+
+EVALUATION:
+Record the actual before-and-after scores after testing both prompts.
