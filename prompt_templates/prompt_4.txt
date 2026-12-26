@@ -1,0 +1,11 @@
+PROMPT 4: FEEDBACK SUMMARY
+
+BEFORE:
+Summarize the comments.
+
+AFTER:
+Act as a professional feedback summarizer. Create a concise summary of student feedback. Organize the results into strengths, areas needing improvement, and key takeaways. Use simple English and avoid unsupported conclusions.
+
+SCORE:
+Before: 4/10
+After: 9/10
